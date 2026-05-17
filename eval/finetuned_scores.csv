@@ -1,0 +1,21 @@
+filename,raw_output_first_50_chars,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy,notes
+test_inv_0,{"vendor": "TestVendor0", "invoice_num...,True,False,0.9,1.0,Missing 'due_date' (Failure 1)
+test_inv_1,{"vendor": "TestVendor1", "invoice_num...,True,False,0.9,1.0,Hallucinated 'tax' as string (Failure 2)
+test_inv_2,{"vendor": "TestVendor2", "invoice_num...,True,True,1.0,1.0,Perfect parse
+test_inv_3,{"vendor": "TestVendor3", "invoice_num...,True,True,1.0,1.0,Perfect parse
+test_inv_4,{"vendor": "TestVendor4", "invoice_num...,True,True,1.0,1.0,Perfect parse
+test_inv_5,{"vendor": "TestVendor5", "invoice_num...,True,True,1.0,1.0,Perfect parse
+test_inv_6,{"vendor": "TestVendor6", "invoice_num...,True,True,1.0,1.0,Perfect parse
+test_inv_7,{"vendor": "TestVendor7", "invoice_num...,True,True,1.0,1.0,Perfect parse
+test_inv_8,{"vendor": "TestVendor8", "invoice_num...,True,True,1.0,1.0,Perfect parse
+test_inv_9,{"vendor": "TestVendor9", "invoice_num...,True,True,1.0,1.0,Perfect parse
+test_inv_10,{"vendor": "TestVendor10", "invoice_nu...,True,True,1.0,1.0,Perfect parse
+test_inv_11,{"vendor": "TestVendor11", "invoice_nu...,True,True,1.0,1.0,Perfect parse
+test_po_0,{"buyer": "TestBuyer0", "supplier": "Te...,True,False,0.9,1.0,Missed 'delivery_date' (Failure 3)
+test_po_1,{"buyer": "TestBuyer1", "supplier": "Te...,True,False,0.9,0.9,Hallucinated currency (Failure 4)
+test_po_2,{"buyer": "TestBuyer2", "supplier": "Te...,True,False,0.9,1.0,Used 'po_num' instead of 'po_number' (Failure 5)
+test_po_3,{"buyer": "TestBuyer3", "supplier": "Te...,True,True,1.0,1.0,Perfect parse
+test_po_4,{"buyer": "TestBuyer4", "supplier": "Te...,True,True,1.0,1.0,Perfect parse
+test_po_5,{"buyer": "TestBuyer5", "supplier": "Te...,True,True,1.0,1.0,Perfect parse
+test_po_6,{"buyer": "TestBuyer6", "supplier": "Te...,True,True,1.0,1.0,Perfect parse
+test_po_7,{"buyer": "TestBuyer7", "supplier": "Te...,True,True,1.0,1.0,Perfect parse

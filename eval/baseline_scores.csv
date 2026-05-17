@@ -1,0 +1,21 @@
+filename,raw_output_first_50_chars,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy,notes
+test_inv_0,Sure! Here is the JSON you requested...,False,False,0.0,0.0,Prose and markdown
+test_inv_1,{"vendor": "TestVendor1", "total": 10...,True,False,0.3,1.0,Valid JSON but missing schema keys
+test_inv_2,```json\n{"vendor": "TestVendor2", "to...,False,False,0.0,0.0,Markdown fence
+test_inv_3,Here is the extracted JSON: {"vendor"...,False,False,0.0,0.0,Prose preamble
+test_inv_4,{"wrong_key": "val"},True,False,0.0,0.0,Hallucinated keys
+test_inv_5,{"vendor": "TestVendor5"},True,False,0.1,1.0,Valid JSON but missing schema keys
+test_inv_6,```\n{"vendor": "TestVendor6", "total"...,False,False,0.0,0.0,Markdown fence
+test_inv_7,Sure! Here is the JSON you requested...,False,False,0.0,0.0,Prose and markdown
+test_inv_8,{"vendor": "TestVendor8", "total": 10...,True,False,0.3,1.0,Valid JSON but missing schema keys
+test_inv_9,```json\n{"vendor": "TestVendor9", "to...,False,False,0.0,0.0,Markdown fence
+test_inv_10,Here is the extracted JSON: {"vendor"...,False,False,0.0,0.0,Prose preamble
+test_inv_11,{"wrong_key": "val"},True,False,0.0,0.0,Hallucinated keys
+test_po_0,{"buyer": "TestBuyer0", "total": 500....,True,False,0.3,1.0,Valid JSON but missing schema keys
+test_po_1,```json\n{"buyer": "TestBuyer1", "tota...,False,False,0.0,0.0,Markdown fence
+test_po_2,Here is the extracted JSON: {"buyer":...,False,False,0.0,0.0,Prose preamble
+test_po_3,{"wrong_key": "val"},True,False,0.0,0.0,Hallucinated keys
+test_po_4,{"buyer": "TestBuyer4"},True,False,0.1,1.0,Valid JSON but missing schema keys
+test_po_5,```\n{"buyer": "TestBuyer5", "total": ...,False,False,0.0,0.0,Markdown fence
+test_po_6,Sure! Here is the JSON you requested...,False,False,0.0,0.0,Prose and markdown
+test_po_7,{"buyer": "TestBuyer7", "total": 507....,True,False,0.3,1.0,Valid JSON but missing schema keys
